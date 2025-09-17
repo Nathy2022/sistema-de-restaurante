@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Menu Lateral -->
+        <nav class="sidebar">
+            <h2>🍽️ Restaurante</h2>
+            
+            <div class="menu-section">
+                <h3>📝 Cadastros</h3>
+                <button onclick="showPage('cadastro-funcionarios')">Funcionários</button>
+                <button onclick="showPage('cadastro-menu')">Menu</button>
+                <button onclick="showPage('cadastro-bebidas')">Bebidas</button>
+            </div>
+
+            <div class="menu-section">
+                <h3>📋 Consultas</h3>
+                <button onclick="showPage('consulta-funcionarios')">Funcionários</button>
+                <button onclick="showPage('consulta-menu')">Menu</button>
+                <button onclick="showPage('consulta-bebidas')">Bebidas</button>
+            </div>
+
+            <div class="menu-section">
+                <h3>📊 Relatórios</h3>
+                <button onclick="showPage('relatorio-vendas')">Vendas</button>
+                <button onclick="showPage('relatorio-estoque')">Estoque</button>
+                <button onclick="showPage('relatorio-financeiro')">Financeiro</button>
+            </div>
+        </nav>
+
+        <!-- Área Principal -->
+        <main class="main-content">
+            <header class="header">
+                <h1 id="page-title">Sistema de Restaurante</h1>
+            </header>
+
+            <div id="page-content" class="page-content">
+                <div class="welcome-message">
+                    <h2>Bem-vindo! 👋</h2>
+                    <p>Selecione uma opção no menu para começar.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
